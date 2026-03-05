@@ -1,0 +1,36 @@
+﻿<Window x:Class="MiniMonitor.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        
+        WindowStyle="None"
+        AllowsTransparency="True"
+        Background="Transparent"
+        Topmost="True"
+        ShowInTaskbar="False"
+        
+        Width="200"
+        Height="120">
+
+    <Border Background="#01000000">
+
+        <StackPanel Margin="10">
+
+            <TextBlock x:Name="cpuTemp"
+                       Text="CPU: -- °C"
+                       FontSize="18"
+                       Foreground="Yellow"/>
+
+            <TextBlock x:Name="gpuTemp"
+                       Text="GPU: -- °C"
+                       FontSize="18"
+                       Foreground="Yellow"/>
+
+            <TextBlock x:Name="ramUsage"
+                       Text="RAM: -- GB"
+                       FontSize="18"
+                       Foreground="Yellow"/>
+
+        </StackPanel>
+
+    </Border>
+</Window>
